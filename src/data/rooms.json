@@ -1,0 +1,33 @@
+{
+  "rooms": [
+    {
+      "id": "bathroom1",
+      "name": "Bathroom 1",
+      "backgroundImage": "/assets/rooms/black.jfif",
+      "walls": [
+        {
+          "id": "wall1",
+          "name": "Left Wall",
+          "points": [200, 200, 800, 200, 800, 800, 200, 800],
+          "fill": "#e8e8e8",
+          "tilt": null,
+          "perspectiveStrength": 0.03,
+          "defaultTile": null,
+          "defaultGroutColor": "#ffffff",
+          "defaultGroutSize": 2
+        },
+        {
+          "id": "wall2",
+          "name": "Right Wall",
+          "points": [1100, 100, 1800, 400, 1800, 900, 1100, 600],
+          "fill": "#d8d8d8",
+          "tilt": "right",
+          "perspectiveStrength": 0.03,
+          "defaultTile": null,
+          "defaultGroutColor": "#ffffff",
+          "defaultGroutSize": 2
+        }
+      ]
+    }
+  ]
+}
